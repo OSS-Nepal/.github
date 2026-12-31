@@ -1,5 +1,6 @@
-
-# 🇳🇵 OSS-Nepal
+<p align="center">
+  <img src="https://raw.githubusercontent.com/OSS-Nepal/assets/refs/heads/main/banner.jpeg" alt="OSS-Nepal — Nepal, built in the open." width="100%" />
+</p>
 
 ### Nepal, built in the open.
 
